@@ -432,11 +432,11 @@
         "stylix": "stylix"
       },
       "locked": {
-        "lastModified": 1797164272,
-        "narHash": "sha256-65/LfrBq6Lw72rQCEqS9c06akCXWngt96RWf4w2pPd0=",
+        "lastModified": 1797651633,
+        "narHash": "sha256-8lnmoxsBhjGPhieCt55ZZyT+Iy4cCITb3ALa3xKXHf4=",
         "owner": "Alxandr",
         "repo": "nix-system",
-        "rev": "4d5fc8eef54968ccaa32b3f806e9a42c5ba4fcbf",
+        "rev": "b9273968d01a93a625f26ece6f0f4f9c1ed2eca5",
         "type": "github"
       },
       "original": {
